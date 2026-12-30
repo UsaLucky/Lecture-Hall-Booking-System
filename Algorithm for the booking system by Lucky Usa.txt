@@ -1,0 +1,27 @@
+The Menu Loop:
+Show the 5 console options to the user.
+Read the user's input choice.
+Repeat this loop until the user inputs"5" to exit.
+
+Book a Hall (Option 1):
+Prompt for hall name, course name, and time.
+Check if the hall and time are free.
+Reject the booking if they are already taken.
+Save the booking to the list if they are free.
+
+View All Bookings (Option 2):
+Check if any bookings exist in the list.
+Print a message if the list is empty.
+Print each booking name and time if the list has data.
+
+Check Hall Availability (Option 3):
+Prompt for a hall name and time.
+Scan the list for a matching slot.
+Show "available" if no matching slot is found.
+Show "not available" if a matching slot is found.
+
+Cancel Booking (Option 4):
+Prompt for the hall name and time.
+Scan the list using a loop.
+Delete the matching booking when found.
+Print a warning if no matching booking exists.
